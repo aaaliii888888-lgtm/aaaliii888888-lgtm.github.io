@@ -1,1 +1,9 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.aaaliii888888_lgtm.twa",
+        "sha256_cert_fingerprints": ["8A:44:A6:66:FA:5C:63:F2:CF:A8:31:B6:C7:DB:89:53:24:2F:77:AA:AB:8E:F4:94:46:4D:C8:70:8F:12:4E:BA"]
+      }
+    }]
 
